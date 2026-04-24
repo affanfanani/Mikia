@@ -3,13 +3,13 @@ import SafeImage from "./SafeImage";
 const carouselItems = [
   {
     id: 1,
-    image: "/images/Lyluy 4.jpeg",
-    title: "Lyluy"
+    image: "/images/Mikia 4.jpeg",
+    title: "Mikia Kristiana"
   },
   {
     id: 2,
-    image: "/images/Lyluy 9.jpeg",
-    title: "Lyluy"
+    image: "/images/Mikia 5.jpeg",
+    title: "Mikia Kristiana"
   },
 ];
 

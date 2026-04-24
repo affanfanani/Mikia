@@ -6,28 +6,28 @@ import { useState, useRef, useEffect } from 'react';
 const initialPlaylistSongs = [
   {
     id: 1,
-    title: "About You",
-    artist: "The 1975",
-    image: "/images/Lyluy.jpeg",
-    audioUrl: "/audio/song lyluy.mp3",
+    title: "Terbuang Dalam Waktu",
+    artist: "Barasuara",
+    image: "/images/Mikia 1.jpeg",
+    audioUrl: "/audio/Mikia 1.mp3",
     duration: "1:00"
   },
   {
     id: 2,
-    title: "Kota Ini Tak Sama Tanpamu",
-    artist: "Nadhif Basamalah",
-    image: "/images/Lyluy 2.jpeg",
-    audioUrl: "/audio/song lyluy 2.mp3",
-    duration: "1:40",
+    title: "My Love",
+    artist: "Westlife",
+    image: "/images/Mikia 2.jpeg",
+    audioUrl: "/audio/Mikia 2.mp3",
+    duration: "00:45",
     volume: 50
   },
   {
     id: 3,
-    title: "Lebih Indah",
-    artist: "Adera",
-    image: "/images/Lyluy 8.jpeg",
-    audioUrl: "/audio/song lyluy 3.mp3",
-    duration: "0:30"
+    title: "Perfect",
+    artist: "Ed Sheeran",
+    image: "/images/Mikia 3.jpeg",
+    audioUrl: "/audio/Mikia 3.mp3",
+    duration: "00:40"
   }
 ];
 
